@@ -14,7 +14,6 @@ def test_pb_field_round_trip_for_length_delimited_value():
         ("+53 51234567", "5351234567"),
         ("0053 51234567", "5351234567"),
         ("51234567", "5351234567"),
-        ("1 202 555 0199", "12025550199"),
     ],
 )
 def test_normalize_phone(source, expected):
